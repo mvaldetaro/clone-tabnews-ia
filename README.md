@@ -24,3 +24,11 @@ Configuração baseada na documentação oficial de
 [lint-staged 17.7.1](https://github.com/lint-staged/lint-staged/blob/v17.7.1/README.md),
 [ESLint 9](https://eslint.org/docs/v9.x/use/command-line-interface) e
 [Prettier 3.10.3](https://github.com/prettier/prettier/blob/3.10.3/docs/cli.md).
+
+## Testes de integração
+
+Execute `npm test` para gerar o build de produção e executar o Vitest.
+Os testes iniciam um servidor em uma porta livre, verificam que a home
+retorna HTTP 200 e contém o título "Em construção", e que uma rota
+inexistente retorna HTTP 404. O servidor é encerrado ao final, inclusive
+quando os testes falham.

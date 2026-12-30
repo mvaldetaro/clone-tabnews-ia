@@ -31,7 +31,7 @@ export default function Inicio() {
           TabNews <span>/ em desenvolvimento</span>
         </p>
         <h1>
-          Em construção<span aria-hidden="true">.</span>
+          Página indisponível<span aria-hidden="true">.</span>
         </h1>
         <p className="descricao">
           Estamos neste exato momento reconstruindo o TabNews, um lugar na

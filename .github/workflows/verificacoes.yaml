@@ -16,6 +16,8 @@ jobs:
         include:
           - nome: ESLint
             script: lint
+          - nome: Vitest
+            script: test
           - nome: Prettier
             script: format:check
 
