@@ -1,0 +1,36 @@
+name: Verificações de código
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verificacoes:
+    name: ${{ matrix.nome }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - nome: ESLint
+            script: lint
+          - nome: Prettier
+            script: format:check
+
+    steps:
+      - name: Obter código
+        uses: actions/checkout@v7.0.1
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: "24"
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Executar verificação
+        run: npm run ${{ matrix.script }}
