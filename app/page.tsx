@@ -23,20 +23,25 @@ async function buscarTotalDeConteudos(): Promise<number | null> {
 }
 
 export default function Inicio() {
-
   return (
     <>
       <Confete />
       <main className="pagina-construcao">
-        <p className="identidade">TabNews <span>/ em desenvolvimento</span></p>
-        <h1>Em construção<span aria-hidden="true">.</span></h1>
+        <p className="identidade">
+          TabNews <span>/ em desenvolvimento</span>
+        </p>
+        <h1>
+          Em construção<span aria-hidden="true">.</span>
+        </h1>
         <p className="descricao">
           Estamos neste exato momento reconstruindo o TabNews, um lugar na
-          internet para quem trabalha com tecnologia e precisa consumir conteúdos
-          com valor concreto
+          internet para quem trabalha com tecnologia e precisa consumir
+          conteúdos com valor concreto
         </p>
         <div className="publicacoes">
-          <Suspense fallback={<p role="status">Carregando total de conteúdos…</p>}>
+          <Suspense
+            fallback={<p role="status">Carregando total de conteúdos…</p>}
+          >
             <TotalDeConteudos />
           </Suspense>
         </div>

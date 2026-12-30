@@ -1,0 +1,6 @@
+# Arquivos gerados automaticamente
+package-lock.json
+skills-lock.json
+
+# Skills instaladas para agentes
+.agents/
